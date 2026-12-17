@@ -3,7 +3,7 @@
 // Language: C++​
 // Verdict: Accepted
 // URL: https://www.codechef.com/practice/course/basic-programming-concepts/DIFF500/problems/CHEFCHOCO
-// Solved on: 2026-12-17T17:06:59.161Z
+// Solved on: 2026-12-17T17:09:15.057Z
 
 
 #include <bits/stdc++.h>
